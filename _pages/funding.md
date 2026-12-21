@@ -1,3 +1,7 @@
+---
+title: "Funding"
+permalink: /funding/
+---
 Research funding and awards
 
 My research has been supported through competitive funding and collaborative research programmes spanning inherited metabolic disease, protein biochemistry and structural biology. My contributions include developing research proposals, shaping scientific direction, coordinating collaborations and supporting the development of structural biology infrastructure.
