@@ -3,8 +3,6 @@ permalink: /publications/
 title: "Publications"
 ---
 
-# Publications
-
 My research spans structural biology, protein biochemistry and the molecular mechanisms of inherited metabolic disease. My publications reflect contributions to understanding the structure, regulation and function of disease-associated proteins.
 
 ## Selected publications
