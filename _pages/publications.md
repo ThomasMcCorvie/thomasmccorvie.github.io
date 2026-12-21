@@ -12,8 +12,6 @@ My research spans structural biology, protein biochemistry, molecular mechanisms
 
 [Full publication record: ORCID](https://orcid.org/0000-0002-1502-7113)
 
-Corresponding-author publications are indicated by *.
-
 ## Selected publications
 
 1. **McIver Z**, He D, Ross J, et al., **McCorvie TJ**, et al. (2026). [Single particle cryo-EM analysis of the Rhodospirillum rubrum encapsulin nanocompartment shows variable loading of encapsulated ferritin cargo proteins and differences in the fivefold pore.](https://doi.org/10.1016/j.jsb.2026.108357) *Journal of Structural Biology*.
@@ -79,6 +77,4 @@ Corresponding-author publications are indicated by *.
 - **McCorvie TJ**, Timson DJ (2014). UDP-Galactose-4-Epimerase (GALE). In: *Handbook of Glycosyltransferases and Related Genes*, pp. 1449–1464.
 
 ---
-
-**ORCID:** [0000-0002-1502-7113](https://orcid.org/0000-0002-1502-7113)
 
