@@ -3,8 +3,6 @@ title: "Publications"
 permalink: /publications/
 ---
 
-# Publications
-
 **27 peer-reviewed publications**, including papers in *Nature*, *Nature Structural & Molecular Biology*, *Nature Communications* and *Human Molecular Genetics*.
 
 My research spans structural biology, protein biochemistry, molecular mechanisms of inherited metabolic disease and protein dysfunction.
